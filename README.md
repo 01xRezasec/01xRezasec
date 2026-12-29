@@ -2,56 +2,69 @@
 
 <p align="center">
   <strong>Think. Build. Secure.</strong><br>
-  <sub>Security engineering · Linux security · Controlled Red Team research</sub>
+  <sub>Practical security engineering · Linux security · Controlled Red Team research</sub>
+</p>
+
+<p align="center">
+  <a href="https://01xrezasec.github.io/">Website</a> ·
+  <a href="https://github.com/01xRezasec?tab=repositories">All repositories</a> ·
+  <a href="mailto:scarynet3@gmail.com">Contact</a>
 </p>
 
 ---
 
-I am **Reza Mahmoudi**, creator of **ScaryNet**. I build practical security tools, investigate system and application security, and document repeatable technical work.
+I’m **Reza Mahmoudi**, creator of **ScaryNet**. I build security-focused software, examine system and application behavior, and turn technical findings into documented, reproducible work.
 
-This profile is the central index for my independent projects. Each tool and research workspace has its own repository, purpose, documentation, and development lifecycle.
+ScaryNet is a growing collection of independent security projects. Each repository has a defined purpose, its own documentation, and a development path. The goal is practical work that can be inspected, tested, and improved—not activity for its own sake.
 
-## Featured work
+## Start here
 
-| Project | Focus | Current direction |
+| Project | What you’ll find | Explore |
 |---|---|---|
-| [Linux Security Auditor](https://github.com/01xRezasec/linux-security-auditor) | Read-only Linux security assessment | Effective OpenSSH configuration auditing, including connection-specific policy evaluation |
-| [Red Team Learning](https://github.com/01xRezasec/Red-Team-Learning) | Controlled security labs and methodology | Building a documented, reproducible learning and testing workspace |
-| [ScaryNet Website](https://01xrezasec.github.io/) | Portfolio and technical research | Project index, research notes, and technical writing |
+| **Linux Security Auditor** | A read-only tool for assessing effective OpenSSH server configuration, including connection-specific policy and Match rules. | [Repository](https://github.com/01xRezasec/linux-security-auditor) |
+| **Red Team Learning** | A controlled workspace for security labs, methodology, evidence handling, and reproducible exercises. | [Repository](https://github.com/01xRezasec/Red-Team-Learning) |
+| **ScaryNet Website** | The central project directory, portfolio, research notes, and technical writing. | [Open website](https://01xrezasec.github.io/) |
 
-## Selected research
+**New here?** Start with the Linux Security Auditor to see a focused security tool, then explore the learning repository for the methodology behind controlled testing.
 
-- [HTTP Security Headers: A Practical Security Analysis](https://01xrezasec.github.io/research/http-security-headers.html) — practical analysis of security headers, their purpose, and configuration considerations.
+## Research and technical writing
 
-## Technical focus
+- [HTTP Security Headers: A Practical Security Analysis](https://01xrezasec.github.io/research/http-security-headers.html) — an applied look at browser-facing security headers, their purpose, and configuration considerations.
 
-- Linux and SSH security assessment
-- Security tooling, automation, and Python
+Research is documented to explain the question, method, observations, limitations, and practical implications—not just the final result.
+
+## Areas of work
+
+- Linux and OpenSSH security assessment
+- Security tooling, Python, and automation
 - Web and application security
 - Controlled Red Team lab design
-- Evidence handling and reproducible testing
-- Technical findings, reporting, and remediation
+- Evidence integrity and reproducible testing
+- Technical analysis, reporting, and remediation
 
-## Engineering standards
+## How I build
 
-- **Evidence first:** claims are supported by tests, reproducible observations, or documented sources.
-- **Scope is explicit:** tools state what they assess, what they do not assess, and where they should be used.
-- **Safe by design:** defensive tools favor read-only behavior and controlled environments unless a project clearly documents otherwise.
-- **Quality over activity:** meaningful features, tests, and documentation matter more than commit volume.
-- **Independent projects:** each tool keeps a clear identity, repository, documentation, and release path.
-- **Honest status:** planned, experimental, tested, and released capabilities are distinguished.
+- **Evidence over claims:** findings should be supported by tests, reproducible observations, or reliable references.
+- **Clear scope:** every project should explain what it does, what it does not do, and where it is appropriate.
+- **Safe by design:** defensive tools favor read-only behavior; offensive techniques belong in explicitly authorized, controlled environments.
+- **Quality over commit count:** useful features, meaningful tests, and clear documentation matter more than activity metrics.
+- **Independent projects:** tools and research workspaces keep separate repositories and lifecycles.
+- **Honest status:** planned, experimental, tested, and released capabilities are clearly distinguished.
 
-## Current project notes
+## Current development
 
-The Linux Security Auditor currently focuses on SSH server configuration. Its development branch has a GitHub Actions test workflow covering Python 3.10, 3.12, and 3.14. The latest validated workflow run is available [here](https://github.com/01xRezasec/linux-security-auditor/actions/runs/52457560270). Development work remains separate from the default branch until it is reviewed and approved.
+The Linux Security Auditor is currently focused on SSH server configuration assessment. Its development workflow includes automated tests across Python 3.10, 3.12, and 3.14. See the [latest validated CI run](https://github.com/01xRezasec/linux-security-auditor/actions/runs/52457560270).
 
-## Connect
+Development changes are reviewed separately from the default branch. A passing test suite is evidence about tested behavior, not a claim that the tool detects every security issue.
 
-For security research, technical collaboration, or project inquiries:
+## Get involved
 
-- **Email:** scarynet3@gmail.com
-- **Website:** https://01xrezasec.github.io/
-- **GitHub:** https://github.com/01xRezasec
+- **Explore:** browse the featured repositories and their documentation.
+- **Discuss:** open an issue for a reproducible bug, a concrete improvement, or a technical question.
+- **Collaborate:** reach out about security research, defensive tooling, or controlled lab work.
+- **Follow:** follow this profile to see new ScaryNet projects and documented improvements.
+
+For collaboration or project inquiries: **[scarynet3@gmail.com](mailto:scarynet3@gmail.com)**
 
 ---
 
