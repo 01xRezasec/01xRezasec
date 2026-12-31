@@ -21,15 +21,15 @@ ScaryNet is a growing collection of independent security projects. Each reposito
 
 | Project | What you’ll find | Explore |
 |---|---|---|
-| **Linux Security Auditor** | A read-only tool for assessing effective OpenSSH server configuration, including connection-specific policy and Match rules. | [Repository](https://github.com/01xRezasec/linux-security-auditor) |
+| **ScaryNet Evidence Manager** | A local-first Go CLI for evidence intake, SHA-256 integrity verification, custody records, and audit history. | [Repository](https://github.com/01xRezasec/scarynet-evidence-manager) · [v1.0.0](https://github.com/01xRezasec/scarynet-evidence-manager/releases/tag/v1.0.0) |
+| **ScaryNet Web Assessment** | A passive HTTP/HTTPS configuration assessment CLI with JSON and HTML reports. | [Repository](https://github.com/01xRezasec/web-assessment) · [v1.0.0](https://github.com/01xRezasec/web-assessment/releases/tag/v1.0.0) |
 | **Red Team Learning** | A controlled workspace for security labs, methodology, evidence handling, and reproducible exercises. | [Repository](https://github.com/01xRezasec/Red-Team-Learning) |
-| **ScaryNet Website** | The central project directory, portfolio, research notes, and technical writing. | [Open website](https://01xrezasec.github.io/) |
 
-**New here?** Start with the Linux Security Auditor to see a focused security tool, then explore the learning repository for the methodology behind controlled testing.
+**New here?** Start with Web Assessment for a focused security tool, then explore Evidence Manager to see how evidence integrity and handling are validated.
 
 ## Research and technical writing
 
-- [HTTP Security Headers: A Practical Security Analysis](https://01xrezasec.github.io/research/http-security-headers.html) — an applied look at browser-facing security headers, their purpose, and configuration considerations.
+- [Research & Technical Notes](https://01xrezasec.github.io/research.html) — current research topics, methods, and technical investigations.
 
 Research is documented to explain the question, method, observations, limitations, and practical implications—not just the final result.
 
@@ -53,7 +53,7 @@ Research is documented to explain the question, method, observations, limitation
 
 ## Current development
 
-The Linux Security Auditor is currently focused on SSH server configuration assessment. Its development workflow includes automated tests across Python 3.10, 3.12, and 3.14. See the [latest validated CI run](https://github.com/01xRezasec/linux-security-auditor/actions/runs/52457560270).
+Current published tools include Web Assessment v1.0.0 and Evidence Manager v1.0.0. Their repositories contain installation instructions, release assets, test workflows, and documented security limitations.
 
 Development changes are reviewed separately from the default branch. A passing test suite is evidence about tested behavior, not a claim that the tool detects every security issue.
 
